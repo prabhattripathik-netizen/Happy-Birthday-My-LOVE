@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Happy Birthday, My Love ✨</title>
+  <title>Happy Birthday, Sameeksha ✨</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -38,7 +38,6 @@
       line-height: 1.6;
     }
 
-    /* Ambient Starfield & Floating Hearts Canvas */
     #fx-canvas {
       position: fixed;
       inset: 0;
@@ -48,7 +47,6 @@
       z-index: 1;
     }
 
-    /* Top Controls Bar */
     .top-bar {
       position: fixed;
       top: 16px;
@@ -100,7 +98,6 @@
       display: none !important;
     }
 
-    /* Stage Wrapper */
     .stage {
       position: relative;
       z-index: 10;
@@ -122,7 +119,6 @@
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
 
-    /* STAGE 1: Wax-Sealed Envelope */
     .envelope-wrapper {
       text-align: center;
       max-width: 440px;
@@ -140,6 +136,7 @@
       border-radius: 999px;
       margin-bottom: 18px;
       border: 1px solid rgba(244, 114, 182, 0.3);
+      user-select: none;
     }
 
     .hero-title {
@@ -226,7 +223,6 @@
       z-index: 2;
     }
 
-    /* STAGE 2: Interactive Birthday Cake */
     .cake-stage-box {
       text-align: center;
       max-width: 460px;
@@ -366,7 +362,6 @@
       background: rgba(244, 114, 182, 0.18);
     }
 
-    /* STAGE 3: Full Birthday Celebration & Keepsake */
     .celebration-container {
       max-width: 780px;
       width: 100%;
@@ -411,7 +406,6 @@
       text-align: right;
     }
 
-    /* Polaroid Frame */
     .polaroid-wrap {
       display: flex;
       justify-content: center;
@@ -451,7 +445,6 @@
       line-height: 1.25;
     }
 
-    /* 4 Flip Cards Grid */
     .section-heading {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.85rem;
@@ -535,7 +528,6 @@
       line-height: 1.55;
     }
 
-    /* Interactive Toys Row */
     .interactive-bar {
       display: flex;
       flex-wrap: wrap;
@@ -566,7 +558,6 @@
       color: rgba(255, 228, 230, 0.5);
     }
 
-    /* Personalize Drawer */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
@@ -657,7 +648,7 @@
     }
   </style>
 </head>
-<body>
+<body class="recipient-mode">
   <canvas id="fx-canvas"></canvas>
 
   <!-- Top Controls -->
@@ -676,8 +667,8 @@
   <!-- STAGE 1: Wax-Sealed Envelope -->
   <section id="stage-1" class="stage active">
     <div class="envelope-wrapper">
-      <div class="subtitle-tag">Our First Birthday Together ✨</div>
-      <h1 class="hero-title">For <span class="bind-her-name">My Favorite Person</span></h1>
+      <div id="secret-unlock-badge" class="subtitle-tag">Our First Birthday Together ✨</div>
+      <h1 class="hero-title">For <span class="bind-her-name">Sameeksha🥹</span></h1>
       <p class="hero-sub">Distance couldn't stop me from making something special for your birthday today.</p>
 
       <div id="open-envelope-btn" class="envelope-card" role="button" tabindex="0">
@@ -694,7 +685,7 @@
   <section id="stage-2" class="stage">
     <div class="cake-stage-box">
       <div class="subtitle-tag">Make A Birthday Wish 🕯️</div>
-      <h2 class="hero-title" style="font-size: 2.3rem;">Happy Birthday, <span class="bind-her-name">Love</span>!</h2>
+      <h2 class="hero-title" style="font-size: 2.3rem;">Happy Birthday, <span class="bind-her-name">Sameeksha🥹</span>!</h2>
       <p class="hero-sub" id="cake-instruction">Tap the candles (or blow into your mic) to blow them out!</p>
 
       <div id="cake-tap-area" class="cake-container">
@@ -720,22 +711,16 @@
     <div class="celebration-container">
       <div class="header-banner">
         <div class="subtitle-tag">Happy First Birthday With Me ❤️</div>
-        <h1 class="hero-title">Happy Birthday, <span class="bind-her-name">My Love</span> ✨</h1>
+        <h1 class="hero-title">Happy Birthday, <span class="bind-her-name">Sameeksha🥹</span> ✨</h1>
         <p class="hero-sub">Miles apart on the map, right beside each other in every text.</p>
       </div>
 
-      <!-- Heartfelt Letter Card -->
       <div class="glass-card">
-        <div class="letter-greeting">Hey <span class="bind-her-name">My Love</span>,</div>
-        <div id="bind-letter" class="letter-body">Happy Birthday! It feels so special knowing that this is your very first birthday with me. Even though we are miles apart and haven't met face-to-face yet, you have somehow become my favorite part of every single day.
-
-I love the little world we’ve built through our screens—the endless late-night texts, sending each other random reels at 2 AM that scream "this is literally us," spamming cute stickers just to make each other smile, and typing out how much we care in the middle of busy days. You don't even have to be in the same room to make my whole mood better; a single notification from you does that effortlessly.
-
-Today is all about you. I hope this year brings you everything that makes your heart feel light, safe, and genuinely happy. One day soon, we’ll replace all these texts and stickers with real hugs—but until then, know that I’m cheering for you from afar and feeling so lucky to call you mine.</div>
-        <div class="letter-signoff">Always yours, <span id="bind-my-name">Yours ❤️</span></div>
+        <div class="letter-greeting">Hey <span class="bind-her-name">Sameeksha🥹</span>,</div>
+        <div id="bind-letter" class="letter-body"></div>
+        <div class="letter-signoff">Always yours, <span id="bind-my-name">Prabhat❤️</span></div>
       </div>
 
-      <!-- Polaroid Keepsake -->
       <div class="polaroid-wrap" id="polaroid-section">
         <div class="polaroid">
           <img id="bind-photo" src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=700&q=80" alt="Us Someday" />
@@ -743,7 +728,6 @@ Today is all about you. I hope this year brings you everything that makes your h
         </div>
       </div>
 
-      <!-- 4 Interactive Flip Cards -->
       <h3 class="section-heading">Little Things I Adore About Us</h3>
       <p class="section-hint">Tap each card to flip it over 💌</p>
 
@@ -755,7 +739,7 @@ Today is all about you. I hope this year brings you everything that makes your h
               <h4>Our Endless Texts</h4>
               <span>Tap to read</span>
             </div>
-            <div class="flip-back" id="bind-card-1">
+            <div class="flip-back">
               From "good morning" texts to sleepy midnight paragraphs, talking to you is the easiest and happiest habit I’ve ever had.
             </div>
           </div>
@@ -768,7 +752,7 @@ Today is all about you. I hope this year brings you everything that makes your h
               <h4>Reels That Scream "Us"</h4>
               <span>Tap to read</span>
             </div>
-            <div class="flip-back" id="bind-card-2">
+            <div class="flip-back">
               Every time I see a funny or cute reel, my thumb automatically hits send to you before I even finish watching it.
             </div>
           </div>
@@ -781,7 +765,7 @@ Today is all about you. I hope this year brings you everything that makes your h
               <h4>Sticker Spam & Love</h4>
               <span>Tap to read</span>
             </div>
-            <div class="flip-back" id="bind-card-3">
+            <div class="flip-back">
               No matter how busy life gets, our little sticker wars and sweet text reminders always make me smile at my phone screen.
             </div>
           </div>
@@ -794,14 +778,13 @@ Today is all about you. I hope this year brings you everything that makes your h
               <h4>First Birthday Together</h4>
               <span>Tap to read</span>
             </div>
-            <div class="flip-back" id="bind-card-4">
+            <div class="flip-back">
               This is the first of many birthdays I get to celebrate you—and I already can't wait for the day we finally celebrate in person.
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Interactive Sticker Shower & Shooting Star Wish -->
       <div class="interactive-bar">
         <button id="sticker-shower-btn" class="action-btn">🧸 Send Sticker & Hug Shower</button>
         <button id="fireworks-btn" class="secondary-btn">🎆 Burst Heart Confetti</button>
@@ -814,30 +797,27 @@ Today is all about you. I hope this year brings you everything that makes your h
     </div>
   </section>
 
-  <!-- Personalize Slide-Over Drawer (Hidden for Recipient) -->
+  <!-- Personalize Drawer (Hidden by default; triple-tap top badge or add ?edit=1 to unlock) -->
   <div id="drawer-backdrop" class="drawer-backdrop creator-only"></div>
   <aside id="drawer" class="drawer creator-only">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
       <h3>Personalize Her Card</h3>
       <button id="close-drawer-btn" class="pill-btn" style="padding: 6px 12px;">✕</button>
     </div>
-    <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 18px;">
-      Customize her name, your name, photo, or message. Clicking <strong>Save & Copy Link</strong> creates a clean link without any edit buttons.
-    </p>
 
     <div class="field-group">
       <label>Her Name or Nickname</label>
-      <input id="input-her-name" type="text" placeholder="e.g., Ananya / My Love" />
+      <input id="input-her-name" type="text" />
     </div>
 
     <div class="field-group">
       <label>Your Name</label>
-      <input id="input-my-name" type="text" placeholder="e.g., Prabhat" />
+      <input id="input-my-name" type="text" />
     </div>
 
     <div class="field-group">
-      <label>Photo URL (Optional — leave default or paste image link)</label>
-      <input id="input-photo" type="url" placeholder="https://..." />
+      <label>Photo URL</label>
+      <input id="input-photo" type="url" />
     </div>
 
     <div class="field-group">
@@ -851,38 +831,26 @@ Today is all about you. I hope this year brings you everything that makes your h
     </div>
 
     <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 18px;">
-      <button id="save-copy-btn" class="action-btn" style="justify-content: center;">🔗 Save & Copy Clean Link for Her</button>
-      <button id="preview-recipient-btn" class="secondary-btn">👁️ Preview Her Exact View</button>
+      <button id="save-copy-btn" class="action-btn" style="justify-content: center;">🔗 Copy Short Link</button>
     </div>
   </aside>
 
-  <div id="toast" class="toast">Copied clean link! Ready to send to her ❤️</div>
+  <div id="toast" class="toast">Short link copied! ❤️</div>
 
   <script>
-    /* =========================================================
-       1. DEFAULT STATE & UTF-8 SAFE URL ENCODING
-    ========================================================= */
     const DEFAULT_STATE = {
-      herName: "My Love",
-      myName: "Yours ❤️",
+      herName: "Sameeksha🥹",
+      myName: "Prabhat❤️",
       photo: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=700&q=80",
       caption: "One day we’ll replace screenshots with real photos together ❤️",
-      letter: `Happy Birthday! It feels so special knowing that this is your very first birthday with me. Even though we are miles apart and haven't met face-to-face yet, you have somehow become my favorite part of every single day.
+      letter: `Happy Birthday My sweetheart🥹! It feels so special knowing that this is your very first birthday with me🥺Even though we are miles apart and haven't met face-to-face yet, you have somehow become my favorite part of every single day🥰
 
-I love the little world we’ve built through our screens—the endless late-night texts, sending each other random reels at 2 AM that scream "this is literally us," spamming cute stickers just to make each other smile, and typing out how much we care in the middle of busy days. You don't even have to be in the same room to make my whole mood better; a single notification from you does that effortlessly.
+I love the little world we’ve built through our screens—the endless late-night texts, sending each other random reels at 2 AM that scream "this is literally us," spamming cute stickers just to make each other smile, and typing out how much we care in the middle of busy days. You don't even have to be in the same room to make my whole mood better; a single notification from you does that effortlessly😘
 
-Today is all about you. I hope this year brings you everything that makes your heart feel light, safe, and genuinely happy. One day soon, we’ll replace all these texts and stickers with real hugs—but until then, know that I’m cheering for you from afar and feeling so lucky to call you mine.`
+Today is all about you. I hope this year brings you everything that makes your heart feel light, safe, and genuinely happy. One day soon, we’ll replace all these texts and stickers with real hugs—but until then, know that I’m cheering for you from afar and feeling so lucky to call you mine🩷🥹`
     };
 
     let state = { ...DEFAULT_STATE };
-
-    function encodeState(obj) {
-      const json = JSON.stringify(obj);
-      const bytes = new TextEncoder().encode(json);
-      let bin = "";
-      bytes.forEach((b) => (bin += String.fromCharCode(b)));
-      return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-    }
 
     function decodeState(str) {
       try {
@@ -899,8 +867,8 @@ Today is all about you. I hope this year brings you everything that makes your h
 
     function loadFromURL() {
       const params = new URLSearchParams(window.location.search);
-      if (params.get("view") === "1") {
-        document.body.classList.add("recipient-mode");
+      if (params.get("edit") === "1") {
+        document.body.classList.remove("recipient-mode");
       }
       const raw = params.get("w");
       if (raw) {
@@ -923,19 +891,11 @@ Today is all about you. I hope this year brings you everything that makes your h
         photoEl.src = DEFAULT_STATE.photo;
       };
 
-      // Sync drawer inputs
       document.getElementById("input-her-name").value = state.herName;
       document.getElementById("input-my-name").value = state.myName;
       document.getElementById("input-photo").value = state.photo;
       document.getElementById("input-caption").value = state.caption;
       document.getElementById("input-letter").value = state.letter;
-    }
-
-    function buildCleanShareURL() {
-      const url = new URL(window.location.href.split("?")[0]);
-      url.searchParams.set("view", "1");
-      url.searchParams.set("w", encodeState(state));
-      return url.toString();
     }
 
     function showToast(msg) {
@@ -945,54 +905,62 @@ Today is all about you. I hope this year brings you everything that makes your h
       setTimeout(() => t.classList.remove("show"), 3000);
     }
 
-    async function copyShareLink() {
-      const cleanUrl = buildCleanShareURL();
+    async function copyShortLink() {
+      const cleanUrl = window.location.origin + window.location.pathname;
       try {
         await navigator.clipboard.writeText(cleanUrl);
-        showToast("Clean link copied! Edit buttons are hidden for her ❤️");
+        showToast("Short link copied! Ready to send to Sameeksha ❤️");
       } catch (err) {
-        prompt("Copy this clean link for your girlfriend:", cleanUrl);
+        prompt("Copy this short link:", cleanUrl);
       }
     }
 
-    /* =========================================================
-       2. WARM FELT-PIANO & MUSIC-BOX AUDIO ENGINE (EAR-SOOTHING)
-    ========================================================= */
+    // Secret 4-tap unlock on top badge if you ever want to open editor
+    let tapCount = 0;
+    document.getElementById("secret-unlock-badge").addEventListener("click", () => {
+      tapCount++;
+      if (tapCount >= 4) {
+        document.body.classList.remove("recipient-mode");
+        showToast("Editor unlocked ✨");
+        tapCount = 0;
+      }
+    });
+
+    /* Warm Felt-Piano & Music-Box Audio Engine */
     let audioCtx = null;
     let isPlaying = false;
     let melodyTimer = null;
     let noteIndex = 0;
 
-    // Gentle Happy Birthday waltz arrangement (frequencies in Hz, duration in sec)
     const MELODY = [
-      { f: 261.63, d: 0.42, bass: 130.81 }, // Hap-
-      { f: 261.63, d: 0.25 },                 // py
-      { f: 293.66, d: 0.68, bass: 164.81 }, // Birth-
-      { f: 261.63, d: 0.68 },                 // day
-      { f: 349.23, d: 0.68, bass: 174.61 }, // to
-      { f: 329.63, d: 1.15, bass: 130.81 }, // you
+      { f: 261.63, d: 0.42, bass: 130.81 },
+      { f: 261.63, d: 0.25 },
+      { f: 293.66, d: 0.68, bass: 164.81 },
+      { f: 261.63, d: 0.68 },
+      { f: 349.23, d: 0.68, bass: 174.61 },
+      { f: 329.63, d: 1.15, bass: 130.81 },
 
-      { f: 261.63, d: 0.42, bass: 130.81 }, // Hap-
-      { f: 261.63, d: 0.25 },                 // py
-      { f: 293.66, d: 0.68, bass: 196.00 }, // Birth-
-      { f: 261.63, d: 0.68 },                 // day
-      { f: 392.00, d: 0.68, bass: 196.00 }, // to
-      { f: 349.23, d: 1.15, bass: 174.61 }, // you
+      { f: 261.63, d: 0.42, bass: 130.81 },
+      { f: 261.63, d: 0.25 },
+      { f: 293.66, d: 0.68, bass: 196.00 },
+      { f: 261.63, d: 0.68 },
+      { f: 392.00, d: 0.68, bass: 196.00 },
+      { f: 349.23, d: 1.15, bass: 174.61 },
 
-      { f: 261.63, d: 0.42, bass: 130.81 }, // Hap-
-      { f: 261.63, d: 0.25 },                 // py
-      { f: 523.25, d: 0.68, bass: 164.81 }, // Birth-
-      { f: 440.00, d: 0.68 },                 // day
-      { f: 349.23, d: 0.68, bass: 174.61 }, // dear
-      { f: 329.63, d: 0.68 },                 // love
-      { f: 293.66, d: 1.15, bass: 146.83 }, // ~
+      { f: 261.63, d: 0.42, bass: 130.81 },
+      { f: 261.63, d: 0.25 },
+      { f: 523.25, d: 0.68, bass: 164.81 },
+      { f: 440.00, d: 0.68 },
+      { f: 349.23, d: 0.68, bass: 174.61 },
+      { f: 329.63, d: 0.68 },
+      { f: 293.66, d: 1.15, bass: 146.83 },
 
-      { f: 466.16, d: 0.42, bass: 174.61 }, // Hap-
-      { f: 466.16, d: 0.25 },                 // py
-      { f: 440.00, d: 0.68, bass: 174.61 }, // Birth-
-      { f: 349.23, d: 0.68 },                 // day
-      { f: 392.00, d: 0.68, bass: 196.00 }, // to
-      { f: 349.23, d: 1.35, bass: 174.61 }  // you
+      { f: 466.16, d: 0.42, bass: 174.61 },
+      { f: 466.16, d: 0.25 },
+      { f: 440.00, d: 0.68, bass: 174.61 },
+      { f: 349.23, d: 0.68 },
+      { f: 392.00, d: 0.68, bass: 196.00 },
+      { f: 349.23, d: 1.35, bass: 174.61 }
     ];
 
     function initAudio() {
@@ -1008,13 +976,11 @@ Today is all about you. I hope this year brings you everything that makes your h
     function playFeltNote(freq, duration, isBass = false) {
       if (!audioCtx) return;
       const now = audioCtx.currentTime;
-
       const osc1 = audioCtx.createOscillator();
       const osc2 = audioCtx.createOscillator();
       const filter = audioCtx.createBiquadFilter();
       const gain = audioCtx.createGain();
 
-      // Pure warm sine + subtle octave shimmer for soft felt-piano / music box tone
       osc1.type = "sine";
       osc1.frequency.setValueAtTime(freq, now);
 
@@ -1024,11 +990,9 @@ Today is all about you. I hope this year brings you everything that makes your h
       const subGain = audioCtx.createGain();
       subGain.gain.setValueAtTime(isBass ? 0.12 : 0.14, now);
 
-      // Low-pass filter removes any sharp or piercing frequencies
       filter.type = "lowpass";
       filter.frequency.setValueAtTime(isBass ? 520 : 1250, now);
 
-      // Smooth, non-clicking ADSR envelope
       const peak = isBass ? 0.07 : 0.11;
       gain.gain.setValueAtTime(0.0001, now);
       gain.gain.linearRampToValueAtTime(peak, now + 0.035);
@@ -1079,9 +1043,7 @@ Today is all about you. I hope this year brings you everything that makes your h
       else startMelody();
     });
 
-    /* =========================================================
-       3. PARTICLE CANVAS (STARS, HEARTS, STICKERS & SHOOTING STARS)
-    ========================================================= */
+    /* Particle Canvas */
     const canvas = document.getElementById("fx-canvas");
     const ctx = canvas.getContext("2d");
     let particles = [];
@@ -1094,7 +1056,6 @@ Today is all about you. I hope this year brings you everything that makes your h
     window.addEventListener("resize", resizeCanvas);
     resizeCanvas();
 
-    // Ambient twinkling stars
     const bgStars = Array.from({ length: 55 }, () => ({
       x: Math.random() * window.innerWidth,
       y: Math.random() * window.innerHeight,
@@ -1134,7 +1095,6 @@ Today is all about you. I hope this year brings you everything that makes your h
     function animateCanvas() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-      // Draw stars
       bgStars.forEach((s) => {
         s.a += s.da;
         if (s.a < 0.15 || s.a > 0.95) s.da *= -1;
@@ -1144,7 +1104,6 @@ Today is all about you. I hope this year brings you everything that makes your h
         ctx.fill();
       });
 
-      // Draw floating stickers / hearts
       for (let i = particles.length - 1; i >= 0; i--) {
         const p = particles[i];
         p.x += p.vx;
@@ -1168,7 +1127,6 @@ Today is all about you. I hope this year brings you everything that makes your h
         ctx.restore();
       }
 
-      // Draw shooting stars
       for (let i = shootingStars.length - 1; i >= 0; i--) {
         const st = shootingStars[i];
         st.x += st.vx;
@@ -1193,149 +1151,3 @@ Today is all about you. I hope this year brings you everything that makes your h
         ctx.fillText("🌠", st.x - 6, st.y + 6);
 
         if (st.text) {
-          ctx.font = "600 13px 'Plus Jakarta Sans', sans-serif";
-          ctx.fillStyle = "#fde68a";
-          ctx.fillText(`"${st.text}"`, st.x - 40, st.y - 12);
-        }
-      }
-
-      requestAnimationFrame(animateCanvas);
-    }
-    animateCanvas();
-
-    /* =========================================================
-       4. MULTI-STAGE FLOW & INTERACTIONS
-    ========================================================= */
-    function switchStage(num) {
-      document.querySelectorAll(".stage").forEach((s) => s.classList.remove("active"));
-      document.getElementById(`stage-${num}`).classList.add("active");
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    }
-
-    // Stage 1 -> Stage 2
-    document.getElementById("open-envelope-btn").addEventListener("click", () => {
-      startMelody();
-      spawnEmojiBurst(["💌", "✨", "💖", "🌸"], 24);
-      switchStage(2);
-    });
-
-    // Stage 2: Candle Blowing
-    let candlesBlown = false;
-    function blowOutCandles() {
-      if (candlesBlown) return;
-      candlesBlown = true;
-      document.querySelectorAll(".candle").forEach((c) => c.classList.add("out"));
-      document.getElementById("cake-instruction").textContent = "Yay!! Your wish is on its way to the stars ✨";
-      spawnEmojiBurst(["🎂", "💖", "✨", "🧸", "🎉", "💕"], 42);
-      setTimeout(() => {
-        switchStage(3);
-      }, 1350);
-    }
-
-    document.getElementById("blow-btn").addEventListener("click", blowOutCandles);
-    document.getElementById("cake-tap-area").addEventListener("click", blowOutCandles);
-
-    // Optional Microphone Blow Detection
-    document.getElementById("mic-btn").addEventListener("click", async () => {
-      try {
-        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-        const micCtx = new (window.AudioContext || window.webkitAudioContext)();
-        const src = micCtx.createMediaStreamSource(stream);
-        const analyser = micCtx.createAnalyser();
-        analyser.fftSize = 256;
-        src.connect(analyser);
-        const data = new Uint8Array(analyser.frequencyBinCount);
-        document.getElementById("cake-instruction").textContent = "Listening... blow gently into your phone mic! 🌬️";
-
-        const checkBlow = () => {
-          if (candlesBlown) {
-            stream.getTracks().forEach((t) => t.stop());
-            return;
-          }
-          analyser.getByteFrequencyData(data);
-          const avg = data.reduce((a, b) => a + b, 0) / data.length;
-          if (avg > 45) {
-            stream.getTracks().forEach((t) => t.stop());
-            blowOutCandles();
-          } else {
-            requestAnimationFrame(checkBlow);
-          }
-        };
-        checkBlow();
-      } catch (e) {
-        showToast("Mic blocked—just tap the cake or 'Blow Out Candles' button!");
-      }
-    });
-
-    // Stage 3 Interactive Buttons
-    document.getElementById("sticker-shower-btn").addEventListener("click", () => {
-      spawnEmojiBurst(["🧸", "🫂", "💖", "🥺", "💌", "✨", "🫶"], 36);
-    });
-
-    document.getElementById("fireworks-btn").addEventListener("click", () => {
-      spawnEmojiBurst(["❤️", "💗", "💓", "💕", "✨", "🌸"], 36);
-    });
-
-    document.getElementById("launch-wish-btn").addEventListener("click", () => {
-      const inp = document.getElementById("wish-input");
-      const val = inp.value.trim();
-      spawnShootingStar(val || "Happy Birthday!");
-      spawnEmojiBurst(["🌠", "✨", "💫"], 14);
-      inp.value = "";
-      showToast("Wish sent across the sky 🌠");
-    });
-
-    /* =========================================================
-       5. PERSONALIZE DRAWER CONTROLS (CREATOR ONLY)
-    ========================================================= */
-    const drawer = document.getElementById("drawer");
-    const backdrop = document.getElementById("drawer-backdrop");
-
-    function openDrawer() {
-      drawer.classList.add("open");
-      backdrop.classList.add("open");
-    }
-
-    function closeDrawer() {
-      drawer.classList.remove("open");
-      backdrop.classList.remove("open");
-    }
-
-    document.getElementById("open-drawer-btn").addEventListener("click", openDrawer);
-    document.getElementById("close-drawer-btn").addEventListener("click", closeDrawer);
-    backdrop.addEventListener("click", closeDrawer);
-
-    document.getElementById("quick-copy-btn").addEventListener("click", copyShareLink);
-
-    document.getElementById("save-copy-btn").addEventListener("click", () => {
-      state.herName = document.getElementById("input-her-name").value.trim() || DEFAULT_STATE.herName;
-      state.myName = document.getElementById("input-my-name").value.trim() || DEFAULT_STATE.myName;
-      state.photo = document.getElementById("input-photo").value.trim() || DEFAULT_STATE.photo;
-      state.caption = document.getElementById("input-caption").value.trim() || DEFAULT_STATE.caption;
-      state.letter = document.getElementById("input-letter").value.trim() || DEFAULT_STATE.letter;
-
-      applyState();
-      closeDrawer();
-      copyShareLink();
-    });
-
-    document.getElementById("preview-recipient-btn").addEventListener("click", () => {
-      state.herName = document.getElementById("input-her-name").value.trim() || DEFAULT_STATE.herName;
-      state.myName = document.getElementById("input-my-name").value.trim() || DEFAULT_STATE.myName;
-      state.photo = document.getElementById("input-photo").value.trim() || DEFAULT_STATE.photo;
-      state.caption = document.getElementById("input-caption").value.trim() || DEFAULT_STATE.caption;
-      state.letter = document.getElementById("input-letter").value.trim() || DEFAULT_STATE.letter;
-
-      applyState();
-      closeDrawer();
-      document.body.classList.add("recipient-mode");
-      switchStage(1);
-      showToast("Previewing her exact view (refresh page to edit again)");
-    });
-
-    // Boot
-    loadFromURL();
-    applyState();
-  </script>
-</body>
-</html>
